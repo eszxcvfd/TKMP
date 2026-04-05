@@ -1,0 +1,16 @@
+{
+  "name": "@warehouse/workers",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@warehouse/eventing": "workspace:*",
+    "@warehouse/observability": "workspace:*",
+    "@warehouse/persistence": "workspace:*"
+  }
+}
