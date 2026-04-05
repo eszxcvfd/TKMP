@@ -1,0 +1,16 @@
+{
+  "name": "@warehouse/module-qc",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@warehouse/contracts": "workspace:*",
+    "@warehouse/eventing": "workspace:*",
+    "@warehouse/shared-kernel": "workspace:*"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "clean": "rm -rf dist"
+  }
+}
