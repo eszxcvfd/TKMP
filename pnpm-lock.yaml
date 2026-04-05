@@ -1,0 +1,265 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    devDependencies:
+      '@types/node':
+        specifier: ^22.14.0
+        version: 22.19.17
+      turbo:
+        specifier: ^2.5.0
+        version: 2.9.3
+      typescript:
+        specifier: ^5.8.3
+        version: 5.9.3
+
+  apps/api-gateway:
+    dependencies:
+      '@warehouse/contracts':
+        specifier: workspace:*
+        version: link:../../packages/contracts
+      '@warehouse/observability':
+        specifier: workspace:*
+        version: link:../../packages/observability
+
+  apps/scheduler:
+    dependencies:
+      '@warehouse/eventing':
+        specifier: workspace:*
+        version: link:../../packages/eventing
+      '@warehouse/persistence':
+        specifier: workspace:*
+        version: link:../../packages/persistence
+
+  apps/web: {}
+
+  apps/workers:
+    dependencies:
+      '@warehouse/eventing':
+        specifier: workspace:*
+        version: link:../../packages/eventing
+      '@warehouse/observability':
+        specifier: workspace:*
+        version: link:../../packages/observability
+      '@warehouse/persistence':
+        specifier: workspace:*
+        version: link:../../packages/persistence
+
+  packages/cache: {}
+
+  packages/contracts: {}
+
+  packages/eventing:
+    dependencies:
+      '@warehouse/contracts':
+        specifier: workspace:*
+        version: link:../contracts
+
+  packages/media: {}
+
+  packages/modules/auth:
+    dependencies:
+      '@warehouse/contracts':
+        specifier: workspace:*
+        version: link:../../contracts
+      '@warehouse/eventing':
+        specifier: workspace:*
+        version: link:../../eventing
+      '@warehouse/shared-kernel':
+        specifier: workspace:*
+        version: link:../../shared-kernel
+
+  packages/modules/inbound:
+    dependencies:
+      '@warehouse/contracts':
+        specifier: workspace:*
+        version: link:../../contracts
+      '@warehouse/eventing':
+        specifier: workspace:*
+        version: link:../../eventing
+      '@warehouse/shared-kernel':
+        specifier: workspace:*
+        version: link:../../shared-kernel
+
+  packages/modules/inventory:
+    dependencies:
+      '@warehouse/contracts':
+        specifier: workspace:*
+        version: link:../../contracts
+      '@warehouse/eventing':
+        specifier: workspace:*
+        version: link:../../eventing
+      '@warehouse/shared-kernel':
+        specifier: workspace:*
+        version: link:../../shared-kernel
+
+  packages/modules/outbound:
+    dependencies:
+      '@warehouse/contracts':
+        specifier: workspace:*
+        version: link:../../contracts
+      '@warehouse/eventing':
+        specifier: workspace:*
+        version: link:../../eventing
+      '@warehouse/shared-kernel':
+        specifier: workspace:*
+        version: link:../../shared-kernel
+
+  packages/modules/procurement:
+    dependencies:
+      '@warehouse/contracts':
+        specifier: workspace:*
+        version: link:../../contracts
+      '@warehouse/eventing':
+        specifier: workspace:*
+        version: link:../../eventing
+      '@warehouse/shared-kernel':
+        specifier: workspace:*
+        version: link:../../shared-kernel
+
+  packages/modules/qc:
+    dependencies:
+      '@warehouse/contracts':
+        specifier: workspace:*
+        version: link:../../contracts
+      '@warehouse/eventing':
+        specifier: workspace:*
+        version: link:../../eventing
+      '@warehouse/shared-kernel':
+        specifier: workspace:*
+        version: link:../../shared-kernel
+
+  packages/modules/qr:
+    dependencies:
+      '@warehouse/contracts':
+        specifier: workspace:*
+        version: link:../../contracts
+      '@warehouse/eventing':
+        specifier: workspace:*
+        version: link:../../eventing
+      '@warehouse/shared-kernel':
+        specifier: workspace:*
+        version: link:../../shared-kernel
+
+  packages/modules/reporting:
+    dependencies:
+      '@warehouse/contracts':
+        specifier: workspace:*
+        version: link:../../contracts
+      '@warehouse/eventing':
+        specifier: workspace:*
+        version: link:../../eventing
+      '@warehouse/shared-kernel':
+        specifier: workspace:*
+        version: link:../../shared-kernel
+
+  packages/modules/transfer:
+    dependencies:
+      '@warehouse/contracts':
+        specifier: workspace:*
+        version: link:../../contracts
+      '@warehouse/eventing':
+        specifier: workspace:*
+        version: link:../../eventing
+      '@warehouse/shared-kernel':
+        specifier: workspace:*
+        version: link:../../shared-kernel
+
+  packages/observability: {}
+
+  packages/persistence:
+    dependencies:
+      '@warehouse/eventing':
+        specifier: workspace:*
+        version: link:../eventing
+
+  packages/shared-kernel: {}
+
+packages:
+
+  '@turbo/darwin-64@2.9.3':
+    resolution: {integrity: sha512-P8foouaP+y/p+hhEGBoZpzMbpVvUMwPjDpcy6wN7EYfvvyISD1USuV27qWkczecihwuPJzQ1lDBuL8ERcavTyg==}
+    cpu: [x64]
+    os: [darwin]
+
+  '@turbo/darwin-arm64@2.9.3':
+    resolution: {integrity: sha512-SIzEkvtNdzdI50FJDaIQ6kQGqgSSdFPcdn0wqmmONN6iGKjy6hsT+EH99GP65FsfV7DLZTh2NmtTIRl2kdoz5Q==}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@turbo/linux-64@2.9.3':
+    resolution: {integrity: sha512-pLRwFmcHHNBvsCySLS6OFabr/07kDT2pxEt/k6eBf/3asiVQZKJ7Rk88AafQx2aYA641qek4RsXvYO3JYpiBug==}
+    cpu: [x64]
+    os: [linux]
+
+  '@turbo/linux-arm64@2.9.3':
+    resolution: {integrity: sha512-gy6ApUroC2Nzv+qjGtE/uPNkhHAFU4c8God+zd5Aiv9L9uBgHlxVJpHT3XWl5xwlJZ2KWuMrlHTaS5kmNB+q1Q==}
+    cpu: [arm64]
+    os: [linux]
+
+  '@turbo/windows-64@2.9.3':
+    resolution: {integrity: sha512-d0YelTX6hAsB7kIEtGB3PzIzSfAg3yDoUlHwuwJc3adBXUsyUIs0YLG+1NNtuhcDOUGnWQeKUoJ2pGWvbpRj7w==}
+    cpu: [x64]
+    os: [win32]
+
+  '@turbo/windows-arm64@2.9.3':
+    resolution: {integrity: sha512-/08CwpKJl3oRY8nOlh2YgilZVJDHsr60XTNxRhuDeuFXONpUZ5X+Nv65izbG/xBew9qxcJFbDX9/sAmAX+ITcQ==}
+    cpu: [arm64]
+    os: [win32]
+
+  '@types/node@22.19.17':
+    resolution: {integrity: sha512-wGdMcf+vPYM6jikpS/qhg6WiqSV/OhG+jeeHT/KlVqxYfD40iYJf9/AE1uQxVWFvU7MipKRkRv8NSHiCGgPr8Q==}
+
+  turbo@2.9.3:
+    resolution: {integrity: sha512-J/VUvsGRykPb9R8Kh8dHVBOqioDexLk9BhLCU/ZybRR+HN9UR3cURdazFvNgMDt9zPP8TF6K73Z+tplfmi0PqQ==}
+    hasBin: true
+
+  typescript@5.9.3:
+    resolution: {integrity: sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==}
+    engines: {node: '>=14.17'}
+    hasBin: true
+
+  undici-types@6.21.0:
+    resolution: {integrity: sha512-iwDZqg0QAGrg9Rav5H4n0M64c3mkR59cJ6wQp+7C4nI0gsmExaedaYLNO44eT4AtBBwjbTiGPMlt2Md0T9H9JQ==}
+
+snapshots:
+
+  '@turbo/darwin-64@2.9.3':
+    optional: true
+
+  '@turbo/darwin-arm64@2.9.3':
+    optional: true
+
+  '@turbo/linux-64@2.9.3':
+    optional: true
+
+  '@turbo/linux-arm64@2.9.3':
+    optional: true
+
+  '@turbo/windows-64@2.9.3':
+    optional: true
+
+  '@turbo/windows-arm64@2.9.3':
+    optional: true
+
+  '@types/node@22.19.17':
+    dependencies:
+      undici-types: 6.21.0
+
+  turbo@2.9.3:
+    optionalDependencies:
+      '@turbo/darwin-64': 2.9.3
+      '@turbo/darwin-arm64': 2.9.3
+      '@turbo/linux-64': 2.9.3
+      '@turbo/linux-arm64': 2.9.3
+      '@turbo/windows-64': 2.9.3
+      '@turbo/windows-arm64': 2.9.3
+
+  typescript@5.9.3: {}
+
+  undici-types@6.21.0: {}

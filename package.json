@@ -1,0 +1,16 @@
+{
+  "name": "warehouse-system",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.6.0",
+  "scripts": {
+    "build": "turbo run build",
+    "typecheck": "turbo run typecheck",
+    "clean": "turbo run clean"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "turbo": "^2.5.0",
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "lib": ["ES2022"],
+    "strict": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "baseUrl": ".",
+    "paths": {
+      "@warehouse/shared-kernel": ["packages/shared-kernel/src/index.ts"],
+      "@warehouse/contracts": ["packages/contracts/src/index.ts"],
+      "@warehouse/eventing": ["packages/eventing/src/index.ts"],
+      "@warehouse/observability": ["packages/observability/src/index.ts"],
+      "@warehouse/persistence": ["packages/persistence/src/index.ts"],
+      "@warehouse/cache": ["packages/cache/src/index.ts"],
+      "@warehouse/media": ["packages/media/src/index.ts"],
+      "@warehouse/module-*": ["packages/modules/*/src/index.ts"]
+    }
+  }
+}

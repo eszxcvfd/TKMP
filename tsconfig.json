@@ -1,0 +1,25 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./apps/web" },
+    { "path": "./apps/api-gateway" },
+    { "path": "./apps/workers" },
+    { "path": "./apps/scheduler" },
+    { "path": "./packages/shared-kernel" },
+    { "path": "./packages/contracts" },
+    { "path": "./packages/eventing" },
+    { "path": "./packages/observability" },
+    { "path": "./packages/persistence" },
+    { "path": "./packages/cache" },
+    { "path": "./packages/media" },
+    { "path": "./packages/modules/auth" },
+    { "path": "./packages/modules/procurement" },
+    { "path": "./packages/modules/inbound" },
+    { "path": "./packages/modules/inventory" },
+    { "path": "./packages/modules/outbound" },
+    { "path": "./packages/modules/transfer" },
+    { "path": "./packages/modules/qc" },
+    { "path": "./packages/modules/qr" },
+    { "path": "./packages/modules/reporting" }
+  ]
+}
