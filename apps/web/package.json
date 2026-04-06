@@ -6,6 +6,8 @@
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
-    "clean": "rm -rf dist"
+    "test": "pnpm run clean && pnpm run build && node --test dist/**/*.test.js",
+    "test:coverage": "pnpm run clean && pnpm run build && node --test --experimental-test-coverage dist/**/*.test.js",
+    "clean": "rm -rf dist tsconfig.tsbuildinfo"
   }
 }
