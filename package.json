@@ -6,10 +6,14 @@
   "scripts": {
     "build": "turbo run build",
     "typecheck": "turbo run typecheck",
-    "clean": "turbo run clean"
+    "clean": "turbo run clean",
+    "dev:api": "node apps/api-gateway/server.js",
+    "dev:web": "pnpm --filter @warehouse/web dev",
+    "dev": "concurrently \"pnpm dev:api\" \"pnpm dev:web\""
   },
   "devDependencies": {
     "@types/node": "^22.14.0",
+    "concurrently": "^9.2.1",
     "turbo": "^2.5.0",
     "typescript": "^5.8.3"
   }

@@ -12,8 +12,8 @@ const { EventEmitter } = require('events');
 const emitter = new EventEmitter();
 // Each event can have multiple independent consumers (fan-out). Set a generous
 // ceiling so Node doesn't warn when many services subscribe to the same event.
-const MAX_EVENT_LISTENERS = 50;
-emitter.setMaxListeners(MAX_EVENT_LISTENERS);
+const MAX_LISTENERS_PER_EVENT = 50;
+emitter.setMaxListeners(MAX_LISTENERS_PER_EVENT);
 
 /**
  * Publish an event to all registered subscribers.
