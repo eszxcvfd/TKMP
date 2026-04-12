@@ -10,8 +10,10 @@ const { EventEmitter } = require('events');
 
 // Singleton emitter shared across the process (local-dev adapter).
 const emitter = new EventEmitter();
-// Allow many listeners for fan-out scenarios (many services per event).
-emitter.setMaxListeners(50);
+// Each event can have multiple independent consumers (fan-out). Set a generous
+// ceiling so Node doesn't warn when many services subscribe to the same event.
+const MAX_EVENT_LISTENERS = 50;
+emitter.setMaxListeners(MAX_EVENT_LISTENERS);
 
 /**
  * Publish an event to all registered subscribers.

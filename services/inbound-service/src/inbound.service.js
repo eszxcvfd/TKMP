@@ -27,6 +27,10 @@ function createInboundReceipt(dto) {
       createdAt: new Date().toISOString(),
     };
 
+    if (!Number.isFinite(receipt.quantity) || receipt.quantity <= 0) {
+      throw new Error('quantity must be a positive finite number');
+    }
+
     // Persist (in-memory for now)
     repository.save(receipt);
 

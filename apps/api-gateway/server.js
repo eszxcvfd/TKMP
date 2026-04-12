@@ -82,7 +82,12 @@ app.get('/api/audit', (_req, res) => {
 const PORT = process.env.PORT || 4000;
 
 // Start event consumers BEFORE accepting requests so no events are missed.
-startWorker();
+try {
+  startWorker();
+} catch (err) {
+  console.error('[api-gateway] failed to start worker – aborting:', err.message);
+  process.exit(1);
+}
 
 app.listen(PORT, () => {
   console.log(`[api-gateway] listening on http://localhost:${PORT}`);
