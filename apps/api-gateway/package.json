@@ -2,14 +2,25 @@
   "name": "@warehouse/api-gateway",
   "version": "0.1.0",
   "private": true,
-  "type": "module",
+  "main": "server.js",
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
-    "clean": "rm -rf dist"
+    "clean": "rm -rf dist",
+    "start": "node server.js",
+    "dev": "node --watch server.js"
   },
   "dependencies": {
     "@warehouse/contracts": "workspace:*",
-    "@warehouse/observability": "workspace:*"
+    "@warehouse/observability": "workspace:*",
+    "@warehouse/event-bus": "workspace:*",
+    "@warehouse/event-contracts": "workspace:*",
+    "@warehouse/shared": "workspace:*",
+    "@warehouse/inbound-service": "workspace:*",
+    "@warehouse/inventory-service": "workspace:*",
+    "@warehouse/audit-service": "workspace:*",
+    "@warehouse/worker": "workspace:*",
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
   }
 }
